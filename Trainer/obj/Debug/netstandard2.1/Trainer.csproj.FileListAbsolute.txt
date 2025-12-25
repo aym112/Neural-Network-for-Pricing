@@ -1,0 +1,13 @@
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\bin\Debug\netstandard2.1\Trainer.deps.json
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\bin\Debug\netstandard2.1\Trainer.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\bin\Debug\netstandard2.1\Trainer.pdb
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\bin\Debug\netstandard2.1\NeuralNetwork.Common.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\bin\Debug\netstandard2.1\NeuralNetwork.Common.pdb
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.csproj.AssemblyReference.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.AssemblyInfoInputs.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.AssemblyInfo.cs
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.csproj.CoreCompileInputs.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.csproj.Up2Date
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\Trainer\obj\Debug\netstandard2.1\Trainer.pdb

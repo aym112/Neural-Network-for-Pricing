@@ -1,0 +1,15 @@
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\bin\Debug\netstandard2.1\DataProviders.deps.json
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\bin\Debug\netstandard2.1\DataProviders.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\bin\Debug\netstandard2.1\DataProviders.pdb
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\bin\Debug\netstandard2.1\NeuralNetwork.Common.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\bin\Debug\netstandard2.1\NeuralNetwork.Common.pdb
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.csproj.AssemblyReference.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.Properties.Resources.resources
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.csproj.GenerateResource.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.AssemblyInfoInputs.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.AssemblyInfo.cs
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.csproj.CoreCompileInputs.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProv.D2DE0D84.Up2Date
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\DataProviders\obj\Debug\netstandard2.1\DataProviders.pdb

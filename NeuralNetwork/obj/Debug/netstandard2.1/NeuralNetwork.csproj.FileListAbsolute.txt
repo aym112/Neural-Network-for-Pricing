@@ -1,0 +1,13 @@
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\bin\Debug\netstandard2.1\NeuralNetwork.deps.json
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\bin\Debug\netstandard2.1\NeuralNetwork.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\bin\Debug\netstandard2.1\NeuralNetwork.pdb
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\bin\Debug\netstandard2.1\NeuralNetwork.Common.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\bin\Debug\netstandard2.1\NeuralNetwork.Common.pdb
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.csproj.AssemblyReference.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.AssemblyInfoInputs.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.AssemblyInfo.cs
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.csproj.CoreCompileInputs.cache
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNe.3CC73622.Up2Date
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.dll
+C:\Users\ayman\OneDrive\Bureau\Projects\Group_11\NeuralNetwork\obj\Debug\netstandard2.1\NeuralNetwork.pdb

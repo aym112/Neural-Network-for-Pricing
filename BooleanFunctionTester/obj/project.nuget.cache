@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "UubTs3bBQZQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ayman\\OneDrive\\Bureau\\Projects\\NeuralNetworks\\BooleanFunctionTester\\BooleanFunctionTester.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ayman\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512",
+    "C:\\Users\\ayman\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\ayman\\.nuget\\packages\\prism.core\\8.1.97\\prism.core.8.1.97.nupkg.sha512",
+    "C:\\Users\\ayman\\.nuget\\packages\\system.data.datasetextensions\\4.5.0\\system.data.datasetextensions.4.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.CSharp will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\Users\\ayman\\OneDrive\\Bureau\\Projects\\NeuralNetworks\\BooleanFunctionTester\\BooleanFunctionTester.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ayman\\OneDrive\\Bureau\\Projects\\NeuralNetworks\\BooleanFunctionTester\\BooleanFunctionTester.csproj",
+      "libraryId": "Microsoft.CSharp",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    }
+  ]
+}
